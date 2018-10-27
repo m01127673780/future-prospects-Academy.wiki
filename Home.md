@@ -4,9 +4,9 @@
 ## And spreading Islam in Europe
 ### what you need run the app knowledge
 *   HTML5 
-*  CSS3
-*   Java script or 
-*   Jqyery
+*   CSS3
+*   Jqyery or  
+*   Java script
 *   Bootstrap
 
 
