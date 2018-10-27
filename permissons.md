@@ -1,0 +1,1 @@
+To use this app you have to get permissons for  developer upload new versions 
